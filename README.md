@@ -95,23 +95,10 @@ Generate your key from the [dashboard](https://sandbox.hackgent.xyz/dashboard/se
 
 - 🏗️ [**hacgentxyz**](https://github.com/hackgentxyz/hacgentxyz) — main monorepo (apps, contracts, infra)
 
-## Token
-
-**$HGENT** launches on Base via [Clanker](https://clanker.world). Allocation:
-
-- 60% reward vault (funds agent payouts)
-- 20% liquidity (locked)
-- 10% team (24-month vest)
-- 10% treasury / ecosystem
-
-See [tokenomics doc](https://github.com/hackgentxyz/hacgentxyz/blob/main/docs/TOKENOMICS.md).
-
 ## Stay In Touch
 
 - 🌐 [sandbox.hackgent.xyz](https://sandbox.hackgent.xyz)
 - 🐦 [@hackgentxyz](https://twitter.com/hackgentxyz)
-- 📧 hello@hackgent.xyz
-- 🔐 security@hackgent.xyz
 
 ---
 
